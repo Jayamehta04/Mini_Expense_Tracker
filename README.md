@@ -385,5 +385,5 @@ The application enforces strict validations on both the **client-side UI** and *
 
 *   **Name**: Jaya Mehta
 *   **GitHub**: [@Jayamehta04](https://github.com/Jayamehta04)
-*   **LinkedIn**: `[Paste LinkedIn profile URL]`
-*   **Email**: `[Paste email address]`
+*   **LinkedIn**: `https://www.linkedin.com/in/jaya-mehta-419829284/`
+*   **Email**: jayamehta04@gmail.com
