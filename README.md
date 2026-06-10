@@ -7,7 +7,7 @@ A sleek, premium, and recruiter-friendly Full-Stack Personal Finance Dashboard. 
 ## 🚀 Live Demo & Screenshots
 
 *   **Live Demo (Frontend)**: `[Paste Vercel/Netlify URL Here]`
-*   **API Server (Backend)**: `[Paste Render/Heroku URL Here]`
+*   **API Server (Backend)**: `https://mini-expense-tracker-rngv.onrender.com`
 
 ### Application Interface Preview
 ```text
