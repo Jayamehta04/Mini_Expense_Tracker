@@ -25,8 +25,8 @@ function validateExpense(req, res, next) {
 
   // Category validation
   if (!category || !VALID_CATEGORIES.includes(category)) {
-    return res.status(400).json({ 
-      error: `Category is required and must be one of: ${VALID_CATEGORIES.join(', ')}.` 
+    return res.status(400).json({
+      error: `Category is required and must be one of: ${VALID_CATEGORIES.join(', ')}.`
     });
   }
 
@@ -85,13 +85,13 @@ app.get('/expenses', (req, res) => {
 app.post('/expenses', validateExpense, (req, res) => {
   const { amount, category, date, note } = req.validatedExpense;
   const sql = 'INSERT INTO expenses (amount, category, date, note) VALUES (?, ?, ?, ?)';
-  
-  db.run(sql, [amount, category, date, note], function(err) {
+
+  db.run(sql, [amount, category, date, note], function (err) {
     if (err) {
       console.error('Database error inserting expense:', err.message);
       return res.status(500).json({ error: 'Failed to save expense.' });
     }
-    
+
     // Return the created expense
     res.status(201).json({
       id: this.lastID,
@@ -113,14 +113,14 @@ app.put('/expenses/:id', validateExpense, (req, res) => {
   const { amount, category, date, note } = req.validatedExpense;
   const sql = 'UPDATE expenses SET amount = ?, category = ?, date = ?, note = ? WHERE id = ?';
 
-  db.run(sql, [amount, category, date, note, id], function(err) {
+  db.run(sql, [amount, category, date, note, id], function (err) {
     if (err) {
       console.error('Database error updating expense:', err.message);
       return res.status(500).json({ error: 'Failed to update expense.' });
     }
 
     if (this.changes === 0) {
-      return res.status(444).json({ error: 'Expense not found.' });
+      return res.status(404).json({ error: 'Expense not found.' });
     }
 
     res.json({
@@ -141,7 +141,7 @@ app.delete('/expenses/:id', (req, res) => {
   }
 
   const sql = 'DELETE FROM expenses WHERE id = ?';
-  db.run(sql, [id], function(err) {
+  db.run(sql, [id], function (err) {
     if (err) {
       console.error('Database error deleting expense:', err.message);
       return res.status(500).json({ error: 'Failed to delete expense.' });
@@ -180,8 +180,8 @@ app.post('/budgets', (req, res) => {
   const { category, limit_amount } = req.body;
 
   if (!category || !VALID_CATEGORIES.includes(category)) {
-    return res.status(400).json({ 
-      error: `Valid category is required. Must be one of: ${VALID_CATEGORIES.join(', ')}.` 
+    return res.status(400).json({
+      error: `Valid category is required. Must be one of: ${VALID_CATEGORIES.join(', ')}.`
     });
   }
 
@@ -191,8 +191,8 @@ app.post('/budgets', (req, res) => {
   }
 
   const sql = 'INSERT INTO budgets (category, limit_amount) VALUES (?, ?) ON CONFLICT(category) DO UPDATE SET limit_amount = excluded.limit_amount';
-  
-  db.run(sql, [category, parsedLimit], function(err) {
+
+  db.run(sql, [category, parsedLimit], function (err) {
     if (err) {
       console.error('Database error setting budget:', err.message);
       return res.status(500).json({ error: 'Failed to set budget.' });
@@ -219,7 +219,7 @@ app.get('/summary', (req, res) => {
     VALID_CATEGORIES.forEach(cat => {
       categoryTotals[cat] = 0;
     });
-    
+
     let highestExpense = null;
 
     rows.forEach(row => {
