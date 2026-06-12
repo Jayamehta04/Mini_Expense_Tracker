@@ -6,11 +6,11 @@ A sleek, premium, and recruiter-friendly Full-Stack Personal Finance Dashboard. 
 
 ## 🚀 Live Demo & Screenshots
 
-*   **Live Demo (Frontend)**: `[Paste Vercel/Netlify URL Here]`
+*   **Live Demo (Frontend)**: `https://mini-expense-tracker-neon.vercel.app/`
 *   **API Server (Backend)**: `https://mini-expense-tracker-rngv.onrender.com`
 
 ### Application Interface Preview
-```text
+
 ┌────────────────────────────────────────────────────────────────────────┐
 │  MiniExpenseTracker                                    ● Connected     │
 ├────────────────────────────────────────────────────────────────────────┤
@@ -23,10 +23,9 @@ A sleek, premium, and recruiter-friendly Full-Stack Personal Finance Dashboard. 
 │                        │  [CSV Export Button]   │  Category Budgets    │
 │                        │  [Edit & Delete]       │  [Food: 40% Spent]   │
 └────────────────────────┴────────────────────────┴──────────────────────┘
-```
-*(Insert high-resolution screenshots of the dashboard, mobile view, and charts here once deployed)*
+## Screenshots
 
----
+
 
 ## 🌟 Key Features
 
