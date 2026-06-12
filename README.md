@@ -25,6 +25,9 @@ A sleek, premium, and recruiter-friendly Full-Stack Personal Finance Dashboard. 
 └────────────────────────┴────────────────────────┴──────────────────────┘
 ## Screenshots
 
+<img width="1880" height="927" alt="image" src="https://github.com/user-attachments/assets/789241e1-a9ff-4071-85c2-987e56136561" />
+<img width="1841" height="885" alt="image" src="https://github.com/user-attachments/assets/76f49209-aecc-474d-a5d5-3b3c318e1e37" />
+<img width="540" height="1204" alt="WhatsApp Image 2026-06-12 at 9 48 16 PM" src="https://github.com/user-attachments/assets/65b2b360-0163-4916-adbf-3da17d957745" />
 
 
 ## 🌟 Key Features
